@@ -5,4 +5,5 @@ m01 second line
 m02 bugfix 
 m01 third line
 m02 new endline stash
+m04 new line for named stash modify it again 
 
